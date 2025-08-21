@@ -7,5 +7,5 @@ export const Route = createFileRoute("/_layout/contacts/edit/$id")({
 
 function RouteComponent() {
   const { id } = Route.useParams();
-  return <UpdateForm id={""} />;
+  return <UpdateForm id={id} />;
 }
